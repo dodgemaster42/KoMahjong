@@ -1,0 +1,12 @@
+# editor / OS noise
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# lua build output
+*.luac
+
+# local KOReader save data produced while testing
+*.komahjong.save
+*.komahjong.save.bak
